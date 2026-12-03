@@ -45,8 +45,8 @@ dialog{border:0;border-radius:var(--r);padding:16px;width:min(480px,94vw);max-he
 [hidden]{display:none!important}
 /* Live-text wordmark (no image): CSS-styled Arabic lettering */
 .wm{display:inline-flex;flex-direction:column;align-items:center;line-height:1;font-family:Cairo,Tahoma,sans-serif;font-weight:900;font-size:var(--wm,40px);letter-spacing:0;direction:rtl}
-.wm b{position:relative;display:block;color:#dbe6ee;-webkit-text-stroke:calc(var(--wm,40px)*.16) #2848c9;paint-order:stroke fill;text-shadow:0 calc(var(--wm,40px)*.04) calc(var(--wm,40px)*.08) rgba(0,0,0,.35);font-weight:900}
-.wm b::before{content:attr(data-t);position:absolute;inset:0;z-index:-1;color:#e8f6f8;-webkit-text-stroke:calc(var(--wm,40px)*.3) #e8f6f8;paint-order:stroke fill;text-shadow:none}
+.wm b{position:relative;display:block;color:#dbe6ee;-webkit-text-stroke:calc(var(--wm,40px)*.08) #2848c9;paint-order:stroke fill;text-shadow:0 calc(var(--wm,40px)*.04) calc(var(--wm,40px)*.08) rgba(0,0,0,.35);font-weight:900}
+.wm b::before{content:attr(data-t);position:absolute;inset:0;z-index:-1;color:#e8f6f8;-webkit-text-stroke:calc(var(--wm,40px)*.17) #e8f6f8;paint-order:stroke fill;text-shadow:none}
 .wm .a{font-size:.42em;margin-bottom:.12em;-webkit-text-stroke:0;color:#e8f6f8;text-shadow:none;font-weight:800}
 .wm .a::before{display:none}
 .wm .b{font-size:1em;padding:.08em .15em}
